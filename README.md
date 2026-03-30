@@ -63,6 +63,9 @@ Plugin configuration
 * `S3_PROFILE_IMAGE_BUCKET` (default: `""`, meaning profile images are
   stored in the filesystem, rather than in S3)
 * `S3_GRADE_BUCKET` (default: `"{{ S3_STORAGE_BUCKET }}"`)
+* `S3_PARTNER_LOGO_BUCKET` (default: `""`, meaning partner logos are
+  stored in the default storage bucket with signed URLs)
+* `S3_PARTNER_LOGO_CUSTOM_DOMAIN` (default: `""`)
 * `S3_ADDRESSING_STYLE` (default: `"auto"`)
 * `S3_SIGNATURE_VERSION` (default: `"s3v4"`)
 * `S3_CUSTOM_DOMAIN` (default: `""`) — do not set if you are using AWS S3

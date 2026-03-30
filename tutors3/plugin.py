@@ -25,6 +25,8 @@ config = {
         "GRADE_BUCKET": "{{ S3_STORAGE_BUCKET }}",
         "PROFILE_IMAGE_CUSTOM_DOMAIN": "",
         "PROFILE_IMAGE_MAX_AGE": "31536000",
+        "PARTNER_LOGO_BUCKET": "",
+        "PARTNER_LOGO_CUSTOM_DOMAIN": "",
         "ADDRESSING_STYLE": "auto",
         "SIGNATURE_VERSION": "s3v4",
         "CUSTOM_DOMAIN": "",

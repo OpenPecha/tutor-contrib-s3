@@ -1,3 +1,15 @@
 COURSE_IMPORT_EXPORT_STORAGE = STORAGES['default']['BACKEND']
 COURSE_METADATA_EXPORT_STORAGE = STORAGES['default']['BACKEND']
 USER_TASKS_ARTIFACT_STORAGE = STORAGES['default']['BACKEND']
+
+{% if S3_PARTNER_LOGO_BUCKET %}
+PARTNER_LOGO_BACKEND = {
+    "class": STORAGES['default']['BACKEND'],
+    "options": {
+        "bucket_name": "{{ S3_PARTNER_LOGO_BUCKET }}",
+        "location": "partner",
+        "querystring_auth": False,
+        {% if S3_PARTNER_LOGO_CUSTOM_DOMAIN %}"custom_domain": "{{ S3_PARTNER_LOGO_CUSTOM_DOMAIN }}",{% endif %}
+    },
+}
+{% endif %}
