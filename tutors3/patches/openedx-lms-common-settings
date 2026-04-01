@@ -17,4 +17,24 @@ PARTNER_LOGO_BACKEND = {
         {% if S3_PARTNER_LOGO_CUSTOM_DOMAIN %}"custom_domain": "{{ S3_PARTNER_LOGO_CUSTOM_DOMAIN }}",{% endif %}
     },
 }
+
+CENTER_LOGO_BACKEND = {
+    "class": STORAGES['default']['BACKEND'],
+    "options": {
+        "bucket_name": "{{ S3_PARTNER_LOGO_BUCKET }}",
+        "location": "partner/center",
+        "querystring_auth": False,
+        {% if S3_PARTNER_LOGO_CUSTOM_DOMAIN %}"custom_domain": "{{ S3_PARTNER_LOGO_CUSTOM_DOMAIN }}",{% endif %}
+    },
+}
+
+COURSE_CREATOR_STORAGE_BACKEND = {
+    "class": STORAGES['default']['BACKEND'],
+    "options": {
+        "bucket_name": "{{ S3_PARTNER_LOGO_BUCKET }}",
+        "location": "partner/course_creators",
+        "querystring_auth": False,
+        {% if S3_PARTNER_LOGO_CUSTOM_DOMAIN %}"custom_domain": "{{ S3_PARTNER_LOGO_CUSTOM_DOMAIN }}",{% endif %}
+    },
+}
 {% endif %}
